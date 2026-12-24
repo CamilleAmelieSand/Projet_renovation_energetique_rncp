@@ -2,8 +2,6 @@
 
 **Projet de fin de formation du Bootcamp Fullstack Data de Jedha :**
 
-<<<<<<< HEAD
-<<<<<<< HEAD
 **Pour un propriétaire souhaitant entreprendre des travaux de rénovation énergétique, quel coût prévoir et quels gains économiques, quelles économies d’énergie, quelles réductions d’émissions de gaz à effet de serre et quelle amélioration de la classe DPE peut-on estimer après travaux ?**
 
 **Équipe**  
